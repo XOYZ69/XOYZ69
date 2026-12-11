@@ -9,17 +9,17 @@
         { "name": "Python", "icon": "python", "meta": "6 repos · today", "trend": "steady" },
         { "name": "Bash", "icon": "gnubash", "meta": "2 repos · today", "trend": "rising" },
         { "name": "Zig", "icon": "zig", "meta": "2 repos · today", "trend": "rising" },
-        { "name": "Linux", "icon": "linux", "meta": "daily driver", "trend": "steady" }
+        { "name": "C", "icon": "c", "meta": "2 repos · today", "trend": "rising" }
       ],
       "sub": [
-        { "name": "Svelte", "icon": "", "active": true },
-        { "name": "C", "icon": "c", "active": true },
+        { "name": "Linux", "icon": "linux", "active": false },
         { "name": "Git", "icon": "git", "active": false },
+        { "name": "Svelte", "icon": "", "active": true },
         { "name": "LaTeX", "icon": "latex", "active": false },
         { "name": "JavaScript", "icon": "javascript", "active": true },
+        { "name": "Rust", "icon": "rust", "active": true },
         { "name": "TypeScript", "icon": "typescript", "active": true },
-        { "name": "C++", "icon": "cplusplus", "active": true },
-        { "name": "Rust", "icon": "rust", "active": true }
+        { "name": "C++", "icon": "cplusplus", "active": true }
       ]
     },
     {
@@ -29,17 +29,17 @@
         { "name": "Python", "icon": "python", "meta": "6 repos · today", "trend": "steady" },
         { "name": "Bash", "icon": "gnubash", "meta": "2 repos · today", "trend": "rising" },
         { "name": "Zig", "icon": "zig", "meta": "2 repos · today", "trend": "rising" },
-        { "name": "Linux", "icon": "linux", "meta": "daily driver", "trend": "steady" }
+        { "name": "C", "icon": "c", "meta": "2 repos · today", "trend": "rising" }
       ],
       "sub": [
-        { "name": "Svelte", "icon": "", "active": true },
-        { "name": "C", "icon": "c", "active": true },
+        { "name": "Linux", "icon": "linux", "active": false },
         { "name": "Git", "icon": "git", "active": false },
+        { "name": "Svelte", "icon": "", "active": true },
         { "name": "LaTeX", "icon": "latex", "active": false },
         { "name": "JavaScript", "icon": "javascript", "active": true },
+        { "name": "Rust", "icon": "rust", "active": true },
         { "name": "TypeScript", "icon": "typescript", "active": true },
-        { "name": "C++", "icon": "cplusplus", "active": true },
-        { "name": "Rust", "icon": "rust", "active": true }
+        { "name": "C++", "icon": "cplusplus", "active": true }
       ]
     }
   ]
