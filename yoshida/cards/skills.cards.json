@@ -13,8 +13,8 @@
       ],
       "sub": [
         { "name": "Linux", "icon": "linux", "active": false },
-        { "name": "Git", "icon": "git", "active": false },
         { "name": "Svelte", "icon": "", "active": true },
+        { "name": "Git", "icon": "git", "active": false },
         { "name": "LaTeX", "icon": "latex", "active": false },
         { "name": "JavaScript", "icon": "javascript", "active": true },
         { "name": "Rust", "icon": "rust", "active": true },
@@ -33,8 +33,8 @@
       ],
       "sub": [
         { "name": "Linux", "icon": "linux", "active": false },
-        { "name": "Git", "icon": "git", "active": false },
         { "name": "Svelte", "icon": "", "active": true },
+        { "name": "Git", "icon": "git", "active": false },
         { "name": "LaTeX", "icon": "latex", "active": false },
         { "name": "JavaScript", "icon": "javascript", "active": true },
         { "name": "Rust", "icon": "rust", "active": true },
