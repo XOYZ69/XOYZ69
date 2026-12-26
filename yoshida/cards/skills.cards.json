@@ -17,8 +17,8 @@
         { "name": "Git", "icon": "git", "active": false },
         { "name": "LaTeX", "icon": "latex", "active": false },
         { "name": "JavaScript", "icon": "javascript", "active": true },
-        { "name": "Rust", "icon": "rust", "active": true },
         { "name": "TypeScript", "icon": "typescript", "active": true },
+        { "name": "Rust", "icon": "rust", "active": true },
         { "name": "C++", "icon": "cplusplus", "active": true }
       ]
     },
@@ -37,8 +37,8 @@
         { "name": "Git", "icon": "git", "active": false },
         { "name": "LaTeX", "icon": "latex", "active": false },
         { "name": "JavaScript", "icon": "javascript", "active": true },
-        { "name": "Rust", "icon": "rust", "active": true },
         { "name": "TypeScript", "icon": "typescript", "active": true },
+        { "name": "Rust", "icon": "rust", "active": true },
         { "name": "C++", "icon": "cplusplus", "active": true }
       ]
     }
